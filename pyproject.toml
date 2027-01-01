@@ -57,7 +57,7 @@ fast = ["jobify[orjson,pydantic]"]
 optionals = ["jobify[cbor2,msgpack,orjson,pydantic]"]
 prek = ["prek==0.6.2"]
 lint = [
-    "ty==0.0.92",
+    "ty==1.5.0",
     "mypy==2.4.0",
     "ruff==0.17.8",
     # mypy extensions
